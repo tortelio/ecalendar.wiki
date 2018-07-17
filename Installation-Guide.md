@@ -9,6 +9,8 @@ Dependencies:
 1. Use rebar3 to compile and run:
    - ``` $ ./rebar3 shell```
 
+Now the server is running listening on the default (8080) port. Use a http client to send requests to it.
+
 ***
 
 [home](https://github.com/tortelio/ecalendar/wiki)
