@@ -6,5 +6,10 @@ Currently nothing is implemented on the server.
 
 A working calendar server where people can log in and organize events.
 
+
+
+
+
+
 [home](https://github.com/tortelio/ecalendar/wiki)
 
