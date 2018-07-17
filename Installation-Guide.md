@@ -7,6 +7,7 @@ Dependencies:
 1. Go into the directory:
    - ``` $ cd ecalendar/```
 1. Use rebar3 to compile and run:
+   - ``` $ ./rebar3 shell```
 
 ***
 
