@@ -1,1 +1,0 @@
-[home](https://github.com/tortelio/ecalendar/wiki)
