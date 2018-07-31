@@ -1,14 +1,17 @@
 ## Implemented Functions
 
-Currently nothing is implemented on the server.
+Create and get events for one calendar on the url:
+http://localhost:8080/jozsi/calendar
 
 ***
 
 ## Goals
 
-A working calendar server where people can log in and organize events.
+* The ability to modify, delete events.
+* Multiple users with multiple calendars.
+* Compatibility with more clients.
 
 ***
 
-[home](https://github.com/tortelio/ecalendar/wiki)
+[Home](https://github.com/tortelio/ecalendar/wiki)
 
