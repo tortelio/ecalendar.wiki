@@ -1,7 +1,7 @@
-## [What is this project?](https://github.com/tortelio/ecalendar/wiki/What-is-this-project%3F)
+## [1. What is this project?](https://github.com/tortelio/ecalendar/wiki/1.-What-is-this-project%3F)
 
-## [Installation and usage guide](https://github.com/tortelio/ecalendar/wiki/Installation-and-usage-guide)
+## [2.Installation and usage guide](https://github.com/tortelio/ecalendar/wiki/2.-Installation-and-usage-guide)
 
-## [Implemented functions and goals](https://github.com/tortelio/ecalendar/wiki/Implemented-functions-and-goals)
+## [3.Implemented functions and goals](https://github.com/tortelio/ecalendar/wiki/3.-Implemented-functions-and-goals)
 
-## [Tested and working environments](https://github.com/tortelio/ecalendar/wiki/Tested-and-working-environments)
+## [4.Tested and working environments](https://github.com/tortelio/ecalendar/wiki/4.-Tested-and-working-environments)
