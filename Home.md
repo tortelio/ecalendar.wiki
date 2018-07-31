@@ -5,3 +5,5 @@
 ## [3.Implemented functions and goals](https://github.com/tortelio/ecalendar/wiki/3.-Implemented-functions-and-goals)
 
 ## [4.Tested and working environments](https://github.com/tortelio/ecalendar/wiki/4.-Tested-and-working-environments)
+
+## [5.-Problems-and-solutions](https://github.com/tortelio/ecalendar/wiki/5.-Problems-and-solutions)
