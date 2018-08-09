@@ -8,4 +8,4 @@
 
 ## [5. Problems and solutions](https://github.com/tortelio/ecalendar/wiki/5.-Problems-and-solutions)
 
-## [6. Notes for XML response generation](https://github.com/tortelio/ecalendar/wiki/6.-Notes-for-XML-response-generation)
+## [6. XML response generation](https://github.com/tortelio/ecalendar/wiki/6.-Notes-for-XML-response-generation)
