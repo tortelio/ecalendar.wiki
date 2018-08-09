@@ -7,3 +7,5 @@
 ## [4. Tested and working environments](https://github.com/tortelio/ecalendar/wiki/4.-Tested-and-working-environments)
 
 ## [5. Problems and solutions](https://github.com/tortelio/ecalendar/wiki/5.-Problems-and-solutions)
+
+## [6. Notes for XML response generation](https://github.com/tortelio/ecalendar/wiki/6.-Notes-for-XML-response-generation)
