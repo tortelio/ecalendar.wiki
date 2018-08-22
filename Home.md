@@ -13,3 +13,5 @@
 ## [7. Managing users and authorization](https://github.com/tortelio/ecalendar/wiki/7.-Managing-users-and-authorization)
 
 ## [8. Road of process](https://github.com/tortelio/ecalendar/wiki/8.-Road-of-process)
+
+## [9. Known issues](https://github.com/tortelio/ecalendar/wiki/9.-Known-issues)
