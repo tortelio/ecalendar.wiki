@@ -1,4 +1,4 @@
-## [1. What is this project?](https://github.com/tortelio/ecalendar/wiki/1.-What-is-this-project%3F)
+## [01. What is this project?](https://github.com/tortelio/ecalendar/wiki/01.-What-is-this-project%3F)
 
 ## [2. Installation and usage guide](https://github.com/tortelio/ecalendar/wiki/2.-Installation-and-usage-guide)
 
