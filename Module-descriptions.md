@@ -18,10 +18,14 @@
 * Responsible for the calendar data (events...).
 ### ecalendar_db_credential.erl
 * Responsible for the users data (username, password, email...).
-### ecalendar_transform.erl
+### ecalendar_transform.erl 
 * Creates the XML Responses.
-### ecalendar_freebusy.erl
+
+[Page 06.](https://github.com/tortelio/ecalendar/wiki/06.-XML-response-generation)
+### ecalendar_freebusy.erl 
 * Creates the Response body for a freebusy Request.
+
+[Page 05.](https://github.com/tortelio/ecalendar/wiki/05.-Freebusy-availability-module)
 ***
 
 [Home](https://github.com/tortelio/ecalendar/wiki)
