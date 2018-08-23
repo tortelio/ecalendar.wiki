@@ -15,9 +15,9 @@
 ### ecalendar_db.erl
 * Connector between db and non-db modules.
 ### ecalendar_db_calendar.erl
-* Responsible for the calendar data(events...).
+* Responsible for the calendar data (events...).
 ### ecalendar_db_credential.erl
-* Responsible for the user's data(username, password, email...).
+* Responsible for the users data (username, password, email...).
 ### ecalendar_transform.erl
 * Creates the XML Responses.
 ### ecalendar_freebusy.erl
