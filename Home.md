@@ -6,7 +6,7 @@
 
 ## [04. Tested and working environments](https://github.com/tortelio/ecalendar/wiki/04.-Tested-and-working-environments)
 
-## [05. Freebusy availabily module](https://github.com/tortelio/ecalendar/wiki/05.-Freebusy-availabily-module)
+## [05. Freebusy availability module](https://github.com/tortelio/ecalendar/wiki/05.-Freebusy-availability-module)
 
 ## [06. XML response generation](https://github.com/tortelio/ecalendar/wiki/06.-XML-response-generation)
 
