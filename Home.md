@@ -17,3 +17,5 @@
 ## [09. Problems and solutions](https://github.com/tortelio/ecalendar/wiki/09.-Problems-and-solutions)
 
 ## [10. Known issues](https://github.com/tortelio/ecalendar/wiki/10.-Known-issues)
+
+## [11. Module descriptions](https://github.com/tortelio/ecalendar/wiki/11.-Module-descriptions)
